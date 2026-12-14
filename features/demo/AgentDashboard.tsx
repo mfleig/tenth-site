@@ -3,6 +3,7 @@
 import { activityText, nextActionText } from "@/lib/i18n/activity";
 import { fill, formatDate, formatMoney } from "@/lib/i18n/messages";
 import { useI18n } from "@/lib/i18n/use-i18n";
+import { withBasePath } from "@/lib/site";
 import { getPublicUnit, publicUnits, tourPath } from "@/features/property-tour/property";
 import { askingPrice, stages, type DemoState, type Lead, type Stage } from "./data";
 import { addLead, addNote, logTourShare, setStage, toggleShortlist, updateNextAction, useDemoState } from "./state";
@@ -84,7 +85,7 @@ function LeadDetail({ lead, inventory, onStageChange }: { lead: Lead; inventory:
   const draft = nextAction ?? shownNext;
 
   async function copyTour() {
-    const url = new URL(tourPath(locale, unitId), window.location.origin).href;
+    const url = new URL(withBasePath(tourPath(locale, unitId)), window.location.origin).href;
     setShare({ url, message: "" });
     try {
       await navigator.clipboard.writeText(url);

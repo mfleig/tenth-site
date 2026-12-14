@@ -1,6 +1,7 @@
 "use client";
 
 import { localeStorageKey, resolveLocale } from "@/lib/i18n/locale";
+import { withBasePath } from "@/lib/site";
 import { messages } from "@/lib/i18n/messages";
 import Link from "next/link";
 import { useEffect } from "react";
@@ -10,7 +11,7 @@ export default function LocaleGate() {
     const saved = localStorage.getItem(localeStorageKey);
     const locale = saved ? resolveLocale(saved) : navigator.language.toLowerCase().startsWith("es") ? "es" : "en";
     localStorage.setItem(localeStorageKey, locale);
-    window.location.replace(`/${locale}/${window.location.search}`);
+    window.location.replace(`${withBasePath(`/${locale}/`)}${window.location.search}`);
   }, []);
 
   return (

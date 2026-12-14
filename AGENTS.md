@@ -29,6 +29,7 @@ Frontend-only Next.js static export for the TENTH XR studio and the fictional As
 - The Tenth Experience teaser is visual only. No Unity build is integrated.
 - Unit 304 has the optional Three.js tour. Other units use floor plans.
 - Demo edits stay in this browser at `tenth:aster-house:v2`. Buyer links include the locale and public unit or room ids only.
+- GitHub Pages publishes the static `out/` directory through `.github/workflows/pages.yml`, not the repository root. The project URL uses `PAGES_BASE_PATH=/tenth-site`. Local `npm run dev` keeps an empty base path.
 
 ## Languages
 

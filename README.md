@@ -21,6 +21,10 @@ npm run dev
 
 The EN/ES control is in the navigation. It keeps the current page and query, and remembers the choice in this browser. User-facing copy lives in both dictionaries in `lib/i18n/messages.ts`.
 
+## GitHub Pages
+
+The published site is [https://mfleig.github.io/tenth-site/](https://mfleig.github.io/tenth-site/). Pages must use the GitHub Actions source. Pushing to `master` builds `out/` with the `/tenth-site` base path and deploys that directory. Local development does not use the base path.
+
 ## Walk through the demo
 
 1. Open `/en/demo/agents/`. Select Maya Chen, shortlist Unit 304, copy the buyer link, and log the share. Move Maya to **Tour shared** or **Offer made**. Use **ES** in the navigation to see the same workspace in Spanish.
