@@ -1,0 +1,10 @@
+---
+description: Keep TENTH guidance and both languages current
+alwaysApply: true
+---
+
+# TENTH
+
+Update `AGENTS.md` in the same change when routes, product behavior, languages, demo data, or verification steps change. Leave its Next.js managed blocks intact.
+
+The site is bilingual. Every new user-facing string goes in both `en` and `es` in `lib/i18n/messages.ts`. Keep ids stable and translate labels. Preserve the locale, path, and query when linking inside the site.
